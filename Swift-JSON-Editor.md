@@ -1,1 +1,0 @@
-Swift JSON Editor Help
