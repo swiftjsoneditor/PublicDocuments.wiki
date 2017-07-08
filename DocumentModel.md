@@ -1,10 +1,10 @@
-# JavascriptContextController Class (sje)
+# DocumentModel Class
 
-JavascriptContextController class represents a global application context accessed as "sje". Context let you use Swift JSON Editor application internal helper functions to 
+DocumentModel class represents a global application context accessed as "DocumentModel" global variable in script context. DocumentModel let you use Swift JSON Editor application internal **helper functions to**
 
 - Retrive Project Nodes
 - Insert new Project Nodes
-- Use helper functions for encoding, logging etc.
+- Use helper functions for encoding, logging, timestamp etc.
 
 ## Functions
 | Function | Parameters | Returns | Description |
@@ -23,11 +23,10 @@ var sjeTreeNode = function (rootJsonNode, selectedJsonNodes) {
   
     for (var i = 0; i < filtered.length; i++) {
   		var item = filtered[i];
-  		// Use JavascriptContextController via sje global object
-      	sje.log(item);
+      	DocumentModel.log(item);
 	}
 }
 
 ```
 
-Call sje global object to invoke JavascriptContextController functions.
+Call DocumentModel global object to invoke helper functions.
