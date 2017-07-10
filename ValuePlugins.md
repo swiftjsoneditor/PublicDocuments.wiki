@@ -16,6 +16,9 @@ Remember to use Save and Execute button to:
 - Save your modified script text
 - Generate and cache values for all editor fields with associated plugin.
 
+### Plugin Identifier
+When you create custom value plugin in editor, you get assigned value plugin identifier. You are not allowed to change this value. Changing pluginIdentifier will lead to rollback of current plugin save point.
+
 ### Smart Objects
 
 Smart objects with value nodes will **share single instance of plugin**. You only use single editable instance on value nodes in Smart Object. Using value plugins in Smart Objects is the most preffered use for value plugins. 
@@ -84,6 +87,8 @@ function sjePluginClass() {
 
 
 ```
+
+> Do not change pluginIdentifier!!!, If you do so, your current changes will be resettled to last changes
 
 | Parameter/function | Requiered | Type | Returns | Description |
 |----|----|----|----|----|
