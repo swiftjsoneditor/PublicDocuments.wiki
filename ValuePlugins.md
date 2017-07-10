@@ -35,7 +35,7 @@ Quick script:
 var ValuePlugin = function () {
     this.displayName = "Value Plugin Quick Script";
     this.identifier = "com.swiftjsoneditor.valueplugin.user.<IDENTIFIER>";// !!! Do not modify !!!
-    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters) {
+    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters, info) {
         return inputValue;
     };
 }
@@ -74,8 +74,9 @@ var ValuePlugin = function () {
     // @param {String} jsonValue - Original stored value in json editor.
     // @param {Number} arrayIndex - Index of this value node relative to first array container.
     // @param {Object} parameters - Your defined parameters as object.
+    // @param {Object} info - Key value object passed from editor contains extra information.
     // @returns {String} - Override value for display or next value plugin.
-    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters) {
+    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters, info) {
         return inputValue
     };
 }
