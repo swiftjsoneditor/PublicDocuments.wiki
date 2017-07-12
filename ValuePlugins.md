@@ -37,7 +37,7 @@ var ValuePlugin = function () {
     };
 }
 
-function sjePluginClass() {
+function sjeClass() {
     return new ValuePlugin();
 }
   
@@ -78,7 +78,7 @@ var ValuePlugin = function () {
 }
 
 // Requiered global function
-function sjePluginClass() {
+function sjeClass() {
     return new ValuePlugin();
 }
 
