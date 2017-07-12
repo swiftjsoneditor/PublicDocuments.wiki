@@ -12,7 +12,7 @@
 * [JsonPath](https://github.com/swiftjsoneditor/PublicDocuments/wiki/JsonPath)
 
 ## Scripting
-* [Value Plugins](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
+* [Value Plugins](https://github.com/swiftjsoneditor/PublicDocuments/wiki/ValuePlugins)
     * [UIParameters](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
  * [Document Formats](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
  

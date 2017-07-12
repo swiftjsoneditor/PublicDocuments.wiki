@@ -16,6 +16,9 @@ Remember to use Save and Execute button to:
 - Save your modified script text
 - Generate and cache values for all editor fields with associated plugin.
 
+### Plugin Identifier
+When you create custom value plugin in editor, you get assigned value plugin identifier. You are not allowed to change this value. Changing pluginIdentifier will lead to rollback of current plugin save point.
+
 ### Smart Objects
 
 Smart objects with value nodes will **share single instance of plugin**. You only use single editable instance on value nodes in Smart Object. Using value plugins in Smart Objects is the most preffered use for value plugins. 
@@ -32,7 +35,7 @@ Quick script:
 var ValuePlugin = function () {
     this.displayName = "Value Plugin Quick Script";
     this.identifier = "com.swiftjsoneditor.valueplugin.user.<IDENTIFIER>";// !!! Do not modify !!!
-    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters) {
+    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters, info) {
         return inputValue;
     };
 }
@@ -71,8 +74,9 @@ var ValuePlugin = function () {
     // @param {String} jsonValue - Original stored value in json editor.
     // @param {Number} arrayIndex - Index of this value node relative to first array container.
     // @param {Object} parameters - Your defined parameters as object.
+    // @param {Object} info - Key value object passed from editor contains extra information.
     // @returns {String} - Override value for display or next value plugin.
-    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters) {
+    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters, info) {
         return inputValue
     };
 }
@@ -84,6 +88,8 @@ function sjeClass() {
 
 
 ```
+
+> Do not change pluginIdentifier!!!, If you do so, your current changes will be resettled to last changes
 
 | Parameter/function | Requiered | Type | Returns | Description |
 |----|----|----|----|----|
