@@ -15,7 +15,6 @@
 ## Scripting
 * [Value Plugins](https://github.com/swiftjsoneditor/PublicDocuments/wiki/ValuePlugins)
     * [UIParameters](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
- * [Document Formats](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
  
 ## Scripting Classes
 * [DocumentModel](https://github.com/swiftjsoneditor/PublicDocuments/wiki/DocumentModel)
