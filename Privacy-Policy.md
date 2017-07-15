@@ -24,11 +24,11 @@ The Application may use 3rd-party analytics services to collect certain informat
 
 3rd party analytics services used may include:
 
-Hocky App Privacy policy: http://www.hockeyapp.com/terms/
+Hocky App Privacy policy: http://www.hockeyapp.com/ and https://privacy.microsoft.com/en-us/PrivacyStatement
 
 # DISABLING ANALYTICS
 
-All analytics services in the Applications can be disabled by turning off "Diagnostics & Crash Reporting" in the Settings window.
+All analytics services in the Applications can be disabled by turning off "Diagnostics" in the Settings window.
 
 # SECURITY
 
