@@ -2,7 +2,6 @@
 
 * [Change Log](https://github.com/swiftjsoneditor/PublicDocuments/wiki/ChangeLog)
 * [Privacy Policy](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Privacy-Policy)
-
 * [Getting Started](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Home)
 	* [Basic UI](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
 	* [Document Formats](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
