@@ -41,3 +41,7 @@ This Privacy Policy may be updated from time to time for any reason. We will not
 # CONTACT
 
 If you have any questions regarding privacy while using the Application, or have questions about our practices, please contact us via email at jan.kubny@icloud.com.
+
+# EFFECTIVE DATE
+
+07/11/2017
