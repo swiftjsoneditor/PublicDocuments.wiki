@@ -27,14 +27,15 @@ Remember :
 
 > Using value transformers in Smart Objects is the most preffered use for value plugins.
 
-## Basic Value Plugin
+## Basic Value Transformer
 
 Quick script:
 ```javascript
 var ValuePlugin = function () {
-    this.displayName = "Value Plugin Quick Script";
-    this.identifier = "com.swiftjsoneditor.valueplugin.user.<IDENTIFIER>";// !!! Do not modify !!!
-    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters, info) {
+    
+    this.displayName = "Transform value";
+    this.shortDescription = "My value transformer"
+    this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {
         return inputValue;
     };
 }
@@ -42,7 +43,6 @@ var ValuePlugin = function () {
 function sjeClass() {
     return new ValuePlugin();
 }
-  
 ```
 
 
