@@ -27,4 +27,4 @@ THE SOFTWARE.
 ## Chance.js
 
 ### © 2013 Victor Quinn
-Chance and this documentation are released under the terms of the [MIT](https://opensource.org/licenses/MIT)license.
+Chance and this documentation are released under the terms of the [MIT](https://opensource.org/licenses/MIT) license.
