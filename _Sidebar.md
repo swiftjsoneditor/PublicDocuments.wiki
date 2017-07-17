@@ -10,6 +10,7 @@
 	* [Smart Array](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
 * [Change Log](https://github.com/swiftjsoneditor/PublicDocuments/wiki/ChangeLog)
 * [Privacy Policy](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Privacy-Policy)
+* [Credits](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Credits)
 
 ## Json Path
 
