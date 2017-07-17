@@ -17,7 +17,7 @@
 
 ## Scripting
 
-* [Value Plugins](https://github.com/swiftjsoneditor/PublicDocuments/wiki/ValuePlugins)
+* [Value Transformers](https://github.com/swiftjsoneditor/PublicDocuments/wiki/ValueTransformers)
     * [UIParameters](https://github.com/swiftjsoneditor/PublicDocuments/wiki/)
  
 ## Javascript Classes
