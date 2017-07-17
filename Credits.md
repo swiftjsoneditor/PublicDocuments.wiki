@@ -1,6 +1,6 @@
-### Code Mirror
+## Code Mirror
 
-#### https://codemirror.net/LICENSE
+### https://codemirror.net/LICENSE
 
 MIT License
 
@@ -23,3 +23,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+## Chance.js
+
+### © 2013 Victor Quinn
+Chance and this documentation are released under the terms of the [MIT | https://opensource.org/licenses/MIT] license.
