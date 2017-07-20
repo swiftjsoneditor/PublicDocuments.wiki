@@ -1,6 +1,6 @@
 # Value Transformers
 
-For any **String**, **Number**, **Boolean** or **Null** json value in Swift Json Editor one or more user defined value transformers can be appended. 
+For any **String**, **Number**, **Boolean**  json value in Swift Json Editor one or more embedded or user defined value transformers can be appended.
 
 Value transformers let you **temporary override the editor value** to process many kind of customizations like:
 
@@ -14,24 +14,24 @@ Value transformers is a simple **Javascript code** that interact with Swift Json
 
 Remember to use Save and Execute button to:
 - Save your modified script text
-- Generate and cache values for all editor fields with associated plugin.
+- Generate and cache values for all editor fields with associated ValueTransformer.
 
 ### Smart Objects
 
-Smart objects with value nodes will **share single instance of plugin**. You only use single editable instance on all value nodes in Smart Object. 
+Smart objects with value nodes will **share single instance of ValueTransformer**. You only use single editable instance on all value nodes in Smart Object.
 
 Remember :
 - Only single instance is used in Smart Objects.
 - Use Smart objects in Array container for best use as possible.
 - Use arrayIndex to randomize or identify the position of smartObject value node.
 
-> Using value transformers in Smart Objects is the most preffered use for value plugins.
+> Using value transformers in Smart Objects is the most preffered use for value ValueTransformers.
 
 ## Basic Value Transformer
 
 Quick script:
 ```javascript
-var ValuePlugin = function () {
+var ValueTransformer = function () {
     
     this.displayName = "Transform value";
     this.shortDescription = "My value transformer"
@@ -41,7 +41,7 @@ var ValuePlugin = function () {
 }
 
 function sjeClass() {
-    return new ValuePlugin();
+    return new ValueTransformer();
 }
 ```
 
@@ -49,54 +49,39 @@ function sjeClass() {
 Default script:
 
 ```javascript
-var ValuePlugin = function () {
-    
-    // Required displayName
-    this.displayName = "Value Plugin User Script";
-    
-    // Required !!! Do not modify this identifier !!!
-    this.identifier = "com.swiftjsoneditor.valueplugin.user.<IDENTIFIER>";
-    
-    // Optional set to true for timestamp type of plugins
-    this.isCacheDisabled = false;
-    
-    // Optional set to true if you want to lock
-    this.isEditingDisabled = false;
-    
-    // Optional define UI input controls
+/* Documentation : https://github.com/swiftjsoneditor/PublicDocuments/wiki/ValueTransformers */
+var ValueTransformer = function () {
+
+    this.displayName = "Transform value";
+    this.shortDescription = "My value transformer."
     this.parameters = function () {
-        return []
+        return [];
     }
-    
-    // Requiered function executeScript
-    // @param {String} inputValue - Value from editor or value generated from previous value plugin in queue.
+    // Requiered function transform
+    // @param {String} inputValue - Value from editor or value generated from previous value transformer in queue.
     // @param {String} jsonValue - Original stored value in json editor.
     // @param {Number} arrayIndex - Index of this value node relative to first array container.
     // @param {Object} parameters - Your defined parameters as object.
-    // @param {Object} info - Key value object passed from editor contains extra information.
+    // @param {Object} info - Editor passed object with extra information.
     // @returns {String} - Override value for display or next value plugin.
-    this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters, info) {
-        return inputValue
+    this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {
+        return inputValue;
     };
 }
-
 // Requiered global function
 function sjeClass() {
-    return new ValuePlugin();
+    return new ValueTransformer();
 }
-
 
 ```
 
-> Do not change pluginIdentifier!!!, If you do so, your current changes will be resettled to last changes
-
 | Parameter/function | Requiered | Type | Returns | Description |
 |----|----|----|----|----|
-| **displayName** | yes | String | none | Plugin display name. Will be presented in UI|
-| **identifier** | yes | String | none | Automatically generated unique plugin identifier. This cannot be modified.|
+| **displayName** | yes | String | none | ValueTransformer display name. Will be presented in UI|
+| **shortDescription** | yes | String | none | Short description of the |
 | **executeScript** | yes | function | String | Main transform/generate function. Use transform logic and return String/Number/Boolean/Null representation back to editor.|
-| isCacheDisabled | no | Boolean | none | Set to true if your plugin cannot cache values such timestamp generator. If you set to true, editor will process the plugin script on every display, webserver request etc.|
-| isEditingDisabled | no | Boolean | none | Set to true you do not want to edit anymore the plugin in UI.|
+| isCacheDisabled | no | Boolean | none | Set to true if your ValueTransformer cannot cache values such timestamp generator. If you set to true, editor will process the ValueTransformer script on every display, webserver request etc.|
+| isEditingDisabled | no | Boolean | none | Set to true you do not want to edit anymore the ValueTransformer in UI.|
 | parameters | no | Function | Array of Objects | Define your Interface parameters.|
 
 ## Main Function (executeScript)
@@ -111,11 +96,11 @@ Execute script function is a main transform function. The parameters are pased f
 
 ### inputValue
 
-Input value is a parameter value passed from Swift JSON Editor as a main value to use for transform operations. This value is a **result of previous value plugin output or output directly of the value from outline** if this is a first value plugin. You should use this value as it is the input for transforming operations.
+Input value is a parameter value passed from Swift JSON Editor as a main value to use for transform operations. This value is a **result of previous value ValueTransformer output or output directly of the value from outline** if this is a first value ValueTransformer. You should use this value as it is the input for transforming operations.
 
 ### jsonValue
 
-Json value is a parameter value that is representation of the inputted Json value in editor. This value represent the original value that actually exists and is passed unmodified to every value plugin in a row. 
+Json value is a parameter value that is representation of the inputted Json value in editor. This value represent the original value that actually exists and is passed unmodified to every value ValueTransformer in a row.
 
 ### arrayIndex
 
