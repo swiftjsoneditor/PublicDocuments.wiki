@@ -89,15 +89,15 @@ function sjeClass() {
 
 disableLiveRefresh
 
-## Main Function (executeScript)
+## Main Function (transform)
 
 ``` javascript
-this.executeScript = function (inputValue, jsonValue, arrayIndex, parameters) {
+this.transform = function (inputValue, jsonValue, arrayIndex, parameters, info) {
     return inputValue
 };
 ```
 
-Execute script function is a main transform function. The parameters are pased from Swift JSON Editor and you are able to transform the value using simple javascript.
+Transform script function is a main transform function. The parameters are pased from Swift JSON Editor and you are able to transform the value using simple javascript.
 
 ### inputValue
 
@@ -114,3 +114,7 @@ Array index position of the first parent Array container. Use this value as a ba
 ### parameters
 
 If you define UI parameters, this parameter will contain Object of all parameter values defined by user. Read more about constructing the UI elements and usage in separate section here...
+
+### info
+
+Object that defines other properties relevant to script such info.jsonNode (JsonNode class) property of additional information that can be used in script.
