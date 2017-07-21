@@ -79,10 +79,15 @@ function sjeClass() {
 |----|----|----|----|----|
 | **displayName** | yes | String | none | ValueTransformer display name. Will be presented in UI|
 | **shortDescription** | yes | String | none | Short description of the |
-| **executeScript** | yes | function | String | Main transform/generate function. Use transform logic and return String/Number/Boolean/Null representation back to editor.|
+| **transform** | yes | function | String | Main transform/generate function. Use transform logic and return String/Number/Boolean/Null representation back to editor.|
 | isCacheDisabled | no | Boolean | none | Set to true if your ValueTransformer cannot cache values such timestamp generator. If you set to true, editor will process the ValueTransformer script on every display, webserver request etc.|
 | isEditingDisabled | no | Boolean | none | Set to true you do not want to edit anymore the ValueTransformer in UI.|
+| disabledValueTypes | no | Array | Array of integers | Prohibit use on specific value types. Return 2,3,4 as String, Number, Boolean to indicate forbidden types|
+| disableLiveRefresh | no | Boolean | none | Prohibit use of DisableCache function as plugin uses remote fetch or other logic that is incompatible with live refresh |
 | parameters | no | Function | Array of Objects | Define your Interface parameters.|
+
+
+disableLiveRefresh
 
 ## Main Function (executeScript)
 
