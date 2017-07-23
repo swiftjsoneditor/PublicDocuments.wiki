@@ -11,6 +11,7 @@
 * [Change Log](https://github.com/swiftjsoneditor/PublicDocuments/wiki/ChangeLog)
 * [Privacy Policy](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Privacy-Policy)
 * [Credits](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Credits)
+* [Support](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Support)
 
 ## Json Path
 
