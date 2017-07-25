@@ -36,7 +36,7 @@ Some of most features features that you can use in development.
 
 ### Value Transformers
 [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-JsonPath-example.png]]
-Any **SmartArray, String, Number or Boolean** JSON node can receive Value Transformer to temporary override or generate JSON values. Value Transformers cache in general the generated / transformed values. You can optionally opt for Disable Cache values
+Any **SmartArray, String, Number or Boolean** JSON node can receive any number of Value Transformers to temporary **override or generate JSON values**. Value Transformers cache in general the generated / transformed values. You can optionally opt for Disable Cache values
 
 - Use preferably together with Smart Objects to share value transformer instance between all copies.
 - Smart Array will generate values for all its array elements.
