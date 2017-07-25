@@ -1,5 +1,7 @@
 # Welcome to Swift JSON Editor
 
+<https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/Document-promo-01.png>
+
 Thank you for downloading the application from Apple AppStore. You can use most of features for free, however if you want to go pro, purchase a Pro version that unlocks more functionalities. 
 
 ## What is the purpose
