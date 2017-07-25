@@ -20,11 +20,13 @@ Some of most features features that you can use in development.
 
 ### Project Structure
 
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/Project-tree.png]]
 - Save and handle several JSON trees in a project format. Use Folders to group your project models.
 - Import JSON text files from disk, or JSON formatted text from clipboard to create Project Models.
 - Save your most used trees back to iCloud in form of a Private Library (Pro version)
 
 ### Smart Objects
 
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/SmartObjects.mov]]
 - **Smart Object** & **Smart Array** maintains key name, key order structures during editing. No need for renaming or rearranging, all happens in synch.
 - Smart Objects child nodes such (String, Number, Bool) receives **Value Transformers**. Value Transformers are shared between all instances of Smart Objects.
