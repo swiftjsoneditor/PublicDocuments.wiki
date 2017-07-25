@@ -6,4 +6,9 @@ Thank you for downloading the application from Apple AppStore. You can use most 
 
 Swift JSON Editor is a developer tool that manages JSON trees in a project format. Swift JSON Editor is not a text JSON editor and should not be taken as because use internal extended version of JSON that allows more developer features available comparing to textual JSON.
 
-> Do not misunderstand Swift JSON editor as a JSON text editor. If you need to edit thousands of JSON text, plain text edit application is more suitable.
+> Do not misunderstood Swift JSON editor for a JSON text editor. If you need to edit thousands of JSON text, plain text edit application is more suitable.
+
+# The Goal
+
+The goal of the application is to help developers during developing mobile, web or other types of application that relay on JSON exchange format. 
+
