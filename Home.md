@@ -56,3 +56,12 @@ Any project model is accessible via http in web browser or http call. Assign **P
 ### JSON Path
 
 During the development you can use JSON path as a filtering option in UI to select tree objects. Also JSON path can be used inside javascript value transformers. 
+
+### Quick Look
+
+Quick looks is a quick preview of value in JSON tree. Quick look will preview:
+
+- Http pages
+- Links to images
+
+
