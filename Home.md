@@ -42,9 +42,9 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive any number o
 - Smart Array will generate values for all its array elements.
 
 > Create your own value transformer coding simple javascript class. Get Pro version to unlock included value transformers.
-
-|https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png|https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png|
-|https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png|https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png|
+|Image|Image|
+|[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]|[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]|
+|[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]|[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]|
 
 ### HTTP Server
 [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/Project-webserver.png]]
