@@ -48,6 +48,8 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive any number o
 |[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]| [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]|
 
 ### HTTP Server
+
 [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/Project-webserver.png]]
+
 Any project model is accessible via http in web browser or http call. Assign **Project Node Identifier** to identify project node via scripts and customize url address. 
 
