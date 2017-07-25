@@ -42,3 +42,8 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive Value Transf
 - Smart Array will generate values for all its array elements.
 
 > Create your own value transformer coding simple javascript class. Get Pro version to unlock included value transformers.
+
+### HTTP Server
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/Project-webserver.png]]
+Any project model is accessible via http in web browser or http call. Assign **Project Node Identifier** to identify project node via scripts and customize url address. 
+
