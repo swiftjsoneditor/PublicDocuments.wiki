@@ -12,9 +12,17 @@ Swift JSON Editor is a developer tool that manages JSON trees in a project forma
 
 The goal of the application is to help developers during developing mobile, web or other types of application that relay on JSON exchange format. 
 
+## Features
+
+Some of most features features that you can use in development.
+
 ### Project Structure
 
 - Save and handle several JSON trees in a project format. Use Folders to group your project models.
 - Import JSON text files from disk, or JSON formatted text from clipboard to create Project Models.
 - Save your most used trees back to iCloud in form of a Private Library (Pro version)
 
+### Smart Objects
+
+- Smart Object & Smart Array maintains key name, key order structures during editing. No need for renaming or rearranging, all happens in synch.
+- Smart Objects child nodes as (String, Number, Bool) receives Value Transformers. Value Transformers are shared between all instances of Smart Objects.
