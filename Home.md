@@ -43,7 +43,6 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive any number o
 
 > Create your own value transformer coding simple javascript class. Get Pro version to unlock included value transformers.
 
-| Parameter/function | Requiered |
 |----|----|
 |[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]| [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]|
 
