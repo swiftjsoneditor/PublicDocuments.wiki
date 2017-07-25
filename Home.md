@@ -27,6 +27,6 @@ Some of most features features that you can use in development.
 
 ### Smart Objects
 
-[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/SmartObjects.mov]]
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/SmartObjects-opt.gif]]
 - **Smart Object** & **Smart Array** maintains key name, key order structures during editing. No need for renaming or rearranging, all happens in synch.
 - Smart Objects child nodes such (String, Number, Bool) receives **Value Transformers**. Value Transformers are shared between all instances of Smart Objects.
