@@ -31,5 +31,14 @@ Some of most features features that you can use in development.
 [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/SmartObjects-opt.gif]]
 - **Smart Object** & **Smart Array** maintains **key name, key order** during editing. No need for renaming or rearranging, all happens in synch.
 - Deleting, Adding renaming child nodes is reflected in all shared copies.
-- Smart Objects child nodes String, Number, Bool uses **Value Transformers**. Value Transformers are shared between all instances of Smart Object childs.
+- Smart Objects child nodes String, Number, Bool uses **Value Transformers**. Value Transformers are shared between all instances of Smart Object children.
 > Duplicate Smart Objects or Smart Arrays to create copies of same identity. 
+
+### Value Transformers
+
+Any **SmartArray, String, Number or Boolean** JSON node can receive Value Transformer to temporary override or generate JSON values. Value Transformers cache in general the generated / transformed values. You can optionally opt for Disable Cache values
+
+- Use preferably together with Smart Objects to share value transformer instance between all copies.
+- Smart Array will generate values for all its array elements.
+
+> Create your own value transformer coding simple javascript class. Get Pro version to unlock included value transformers.
