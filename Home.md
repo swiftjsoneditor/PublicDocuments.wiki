@@ -53,3 +53,6 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive any number o
 
 Any project model is accessible via http in web browser or http call. Assign **Project Node Identifier** to identify project node via scripts and customize url address. 
 
+### JSON Path
+
+During the development you can use JSON path as a filtering option in UI to select tree objects. Also JSON path can be used inside javascript value transformers. 
