@@ -45,11 +45,6 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive any number o
 
 [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-quickScript.png]]
 
-
-| Gallery | Gallery |
-|----|----|
-|[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]| [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-loremIpsum.png]]|
-
 ### HTTP Server
 
 [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/Project-webserver.png]]
