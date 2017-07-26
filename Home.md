@@ -57,6 +57,8 @@ During the development you can use JSON path as a filtering option in UI to sele
 
 ### Quick Look
 
+[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
+
 Quick looks is a quick preview of value in JSON tree. Quick look will preview:
 
 - Http pages
