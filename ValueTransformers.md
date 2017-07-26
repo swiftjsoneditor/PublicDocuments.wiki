@@ -78,7 +78,7 @@ function sjeClass() {
 | Parameter/function | Requiered | Type | Returns | Description |
 |----|----|----|----|----|
 | **displayName** | yes | String | none | ValueTransformer display name. Will be presented in UI|
-| **shortDescription** | yes | String | none | Short description of the |
+| **shortDescription** | yes | String | none | Short description of value transformer, use more detailed description. |
 | **transform** | yes | function | String | Main transform/generate function. Use transform logic and return String/Number/Boolean/Null representation back to editor.|
 | isCacheDisabled | no | Boolean | none | Set to true if your ValueTransformer cannot cache values such timestamp generator. If you set to true, editor will process the ValueTransformer script on every display, webserver request etc.|
 | isEditingDisabled | no | Boolean | none | Set to true you do not want to edit anymore the ValueTransformer in UI.|
