@@ -57,6 +57,8 @@ Any project model is accessible via http in web browser or http call. Assign **P
 
 ### JSON Path
 
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/JsonPath.gif]]
+
 During the development you can use JSON path as a filtering option in UI to select tree objects. Also JSON path can be used inside javascript value transformers. 
 
 ### Quick Look
