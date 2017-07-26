@@ -47,7 +47,7 @@ Any **SmartArray, String, Number or Boolean** JSON node can receive any number o
 
 ### HTTP Server
 
-[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/Project-webserver.png]]
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/Webserver.gif]]
 
 Any project model is accessible via http in web browser or http call. Assign **Project Node Identifier** to identify project node via scripts and customize url address. 
 
