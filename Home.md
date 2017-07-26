@@ -35,7 +35,11 @@ Some of most features features that you can use in development.
 > Duplicate Smart Objects or Smart Arrays to create copies of same identity. 
 
 ### Value Transformers
+
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/ValueTransformers.gif]]
+
 [[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ValueTransformer-JsonPath-example.png]]
+
 Any **SmartArray, String, Number or Boolean** JSON node can receive any number of Value Transformers to temporary **override or generate JSON values**. Value Transformers cache in general the generated / transformed values. You can optionally opt for Disable Cache values
 
 - Use preferably together with Smart Objects to share value transformer instance between all copies.
