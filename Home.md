@@ -29,6 +29,7 @@ Some of most features features that you can use in development.
 
 ### Smart Objects
 
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/SmartObjects.gif]]
 
 - **Smart Object** & **Smart Array** maintains **key name, key order** during editing. No need for renaming or rearranging, all happens in synch.
 - Deleting, Adding renaming child nodes is reflected in all shared copies.
