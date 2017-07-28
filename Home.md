@@ -27,17 +27,10 @@ Some of most features features that you can use in development.
 - Import JSON text files from disk, or JSON formatted text from clipboard to create Project Models.
 - Save your most used trees back to iCloud in form of a Private Library (Pro version)
 
-### Smart Objects
-
-<OBJECT CLASSID="clsid:02BF25D5-8C17-4B23-BC80-D3488ABDDC6B"
-CODEBASE="http://www.apple.com/qtactivex/qtplugin.cab" WIDTH="200" 
-HEIGHT="180" >
-<PARAM NAME="SRC" VALUE="https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/SmartObjects.mp4" />
-<PARAM NAME="autoplay" VALUE="true" />
-<EMBED SRC="https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/SmartObjects.mp4" TYPE="image/x-macpaint"
-PLUGINSPAGE="http://www.apple.com/quicktime/download" WIDTH="354" 
-HEIGHT="253" AUTOPLAY="true"></EMBED>
-</OBJECT>
+<video width="354" height="253" controls>
+  <source src="https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Videos/SmartObjects.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
 
 - **Smart Object** & **Smart Array** maintains **key name, key order** during editing. No need for renaming or rearranging, all happens in synch.
 - Deleting, Adding renaming child nodes is reflected in all shared copies.
