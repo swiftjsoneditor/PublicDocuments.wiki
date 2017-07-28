@@ -21,6 +21,7 @@ Some of most features features that you can use in development.
 
 ### Project Structure
 
+[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/SmartObjects_sje.png]]
 
 - Save and handle several JSON trees in a project format. Use Folders to group your project models.
 - Import JSON text files from disk, or JSON formatted text from clipboard to create Project Models.
@@ -67,4 +68,3 @@ Quick looks is a quick preview of value in JSON tree. Quick look will preview:
 
 - Http pages
 - Links to images
-
