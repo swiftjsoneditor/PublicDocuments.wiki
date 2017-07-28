@@ -21,7 +21,6 @@ Some of most features features that you can use in development.
 
 ### Project Structure
 
-[[https://github.com/swiftjsoneditor/PublicDocuments/blob/master/Images/ProjectTree.png]]
 
 - Save and handle several JSON trees in a project format. Use Folders to group your project models.
 - Import JSON text files from disk, or JSON formatted text from clipboard to create Project Models.
