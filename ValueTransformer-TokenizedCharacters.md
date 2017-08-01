@@ -27,7 +27,7 @@ Token represents basic single random character evaluation and has basic form **[
 | **\*** |  Any random symbol character | ~!@#$%^&*(){}[] |
 | **{a1x}** |  Any random character defined in pool enclosed in {} | a1x |
 
-## Token Types - Negation & 
+## Token Types - Negation & Examples
 
 | Sign | Description|
 | --- | --- |
