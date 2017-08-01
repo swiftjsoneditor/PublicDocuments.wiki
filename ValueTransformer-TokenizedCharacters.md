@@ -19,13 +19,13 @@ Token represents basic single random character evaluation and has basic form **[
 
 ## Token Types
 
-| Sign | Description|
+| Sign | Description| Set |
 | --- | --- |
-| **#** |  Any random number |
-| **a** |  Any random lowercase character |
-| **A** |  Any random uppercase character |
-| **\*** |  Any random symbol character |
-| **{a1x}** |  Any random character defined in pool enclosed in {} |
+| **#** |  Any random number | 0123456789 |
+| **a** |  Any random lowercase character | abcdefghijklmnopqrstvwuxyz |
+| **A** |  Any random uppercase character | ABCDEFGHIJKLMNOPQRSTVWUXYZ |
+| **\*** |  Any random symbol character | ~!@#$%^&*(){}[] |
+| **{a1x}** |  Any random character defined in pool enclosed in {} | a1x |
 
 ## Token Types - Negation & 
 
