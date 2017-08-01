@@ -1,5 +1,3 @@
-# Tokenized Characters Value Transformer
-
 Tokenized Character transformer creates random string using tokenized random values. 
 
 #### Example
