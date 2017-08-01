@@ -14,9 +14,9 @@ Token represents basic single random character evaluation and has basic form **[
 
 ## Token, Negate Token & Pool
 
-[token_type] - Basic token
+[token_type,token_type,token_type] - Basic token
 
-[^token_type(exclude characters)] - Negate token excluding characters
+[^token_type(exclude characters)] - Negate token excluding specified characters enclosed in ().
 
 [{characters in pool to use}] - Pool, only defined characters
 
@@ -24,12 +24,23 @@ Token represents basic single random character evaluation and has basic form **[
 
 | Sign | Description|
 | --- | --- |
-| **[#]** |  Any random number.|
+| **#** |  Any random number |
+| **a** |  Any random lowercase character |
+| **A** |  Any random uppercase character |
+| ***** |  Any random symbol character |
+| **{a1x}** |  Any random character defined in pool enclosed in {} |
 
-**[^#(07)]** - Any random number excluding 0 and 7.
-**[a]** - Any random lowercase letter.
-**[^a(abc)]** - Any random lowercase letter excluding a,b,c.
-**[A]** - Any random uppercase letter.
-**[^A(abc)]** - Any uppercase letter excluding a,b,c.
-**[*]** - Any random symbol.
-**[^*(%&)] - Any random symbol excluding %,&.
+## Token Types - Negation & 
+
+| Sign | Description|
+| --- | --- |
+| **[#]** |  Any random number.|
+| **[^#(07)]** | Any random number excluding 0 and 7.|
+| **[a]** | Any random lowercase letter.|
+|**[^a(abc)]** | Any random lowercase letter excluding a,b,c.|
+|**[A]** | Any random uppercase letter.|
+|**[^A(abc)]** | Any uppercase letter excluding a,b,c.|
+|**[*]** | Any random symbol.|
+|**[^*(%&)] | Any random symbol excluding %,&.|
+|**[{l9%f}] | Any random character from pool of l9%f |
+|**[a,A,^#(0)]** | Any random lowercase, uppercase or number excluding 0.
