@@ -20,7 +20,7 @@ Token represents basic single random character evaluation and has basic form **[
 ## Token Types
 
 | Sign | Description| Set |
-| --- | --- |
+| --- | --- | --- |
 | **#** |  Any random number | 0123456789 |
 | **a** |  Any random lowercase character | abcdefghijklmnopqrstvwuxyz |
 | **A** |  Any random uppercase character | ABCDEFGHIJKLMNOPQRSTVWUXYZ |
