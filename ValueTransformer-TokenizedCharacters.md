@@ -41,6 +41,6 @@ Token represents basic single random character evaluation and has basic form **[
 |**[A]** | Any random uppercase letter.|
 |**[^A(abc)]** | Any uppercase letter excluding a,b,c.|
 |**[*]** | Any random symbol.|
-|**[^*(%&)] | Any random symbol excluding %,&.|
-|**[{l9%f}] | Any random character from pool of l9%f |
+|**[^*(%&)**] | Any random symbol excluding %,&.|
+|**[{l9%f}**] | Any random character from pool of l9%f |
 |**[a,A,^#(0)]** | Any random lowercase, uppercase or number excluding 0.
