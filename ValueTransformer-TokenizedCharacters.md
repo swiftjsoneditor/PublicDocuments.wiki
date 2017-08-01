@@ -13,12 +13,11 @@ Tokenized characters use a basic token in form of **[some token value]** that wi
 Token represents basic single random character evaluation and has basic form **[something goes here]**
 
 ## Token, Negate Token & Pool
-
-[token_type,token_type,token_type] - Basic token
-
-[^token_type(exclude characters)] - Negate token excluding specified characters enclosed in ().
-
-[{characters in pool to use}] - Pool, only defined characters
+| Sign | Description|
+| --- | --- |
+|**[token_type,token_type,token_type]** | Basic token with 3 sets |
+|**[^token_type(exclude characters)]** | Negate token excluding specified characters enclosed in ().|\
+|**[{characters in pool to use}]** | Pool, only random character from defined set. |
 
 ## Token Types
 
