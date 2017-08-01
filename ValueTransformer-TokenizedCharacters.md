@@ -15,12 +15,17 @@ Token represents basic single random character evaluation and has basic form **[
 ## Token, Negate Token & Pool
 
 [token_type] - Basic token
+
 [^token_type(exclude characters)] - Negate token excluding characters
+
 [{characters in pool to use}] - Pool, only defined characters
 
 ## Token Types
 
-**[#]** - Any random number.
+| Sign | Description|
+| --- | --- |
+| **[#]** |  Any random number.|
+
 **[^#(07)]** - Any random number excluding 0 and 7.
 **[a]** - Any random lowercase letter.
 **[^a(abc)]** - Any random lowercase letter excluding a,b,c.
