@@ -13,6 +13,7 @@
 ## Scripting
 
 * [Value Transformers](https://github.com/swiftjsoneditor/PublicDocuments/wiki/ValueTransformers)
+* [Value Transformers](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Value-Transformers-Library)
  
 ## Javascript Classes
 
