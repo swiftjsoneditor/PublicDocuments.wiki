@@ -1,8 +1,10 @@
 # Roadmap
 
-## Upcoming Version (To Request)
+## Upcoming Version
 
 ### Connection & requests
+
+The main goal of upcoming version is bring Http Requests and scripting API requests functionality.
 
 - Http Requests (Highest Priority)
 - Http Scripted Server (High Priority)
