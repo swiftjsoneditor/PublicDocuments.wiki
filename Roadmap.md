@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Upcoming Version
 
 ### Connection & requests
