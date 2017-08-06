@@ -5,6 +5,7 @@
 * [Privacy Policy](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Privacy-Policy)
 * [Credits](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Credits)
 * [Support](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Support)
+* [Roadmap](https://github.com/swiftjsoneditor/PublicDocuments/wiki/Roadmap)
 
 ## Json Path
 
