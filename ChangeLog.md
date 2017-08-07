@@ -16,3 +16,6 @@ First version released in Apple AppStore including:
 - Select on same level function
 - Drag & Drop, drag to from text files
 - Coding of Value Transformers
+- Quick Look
+- Value Transformer popover
+- Javascript Console
