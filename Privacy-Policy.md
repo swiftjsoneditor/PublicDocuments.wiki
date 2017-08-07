@@ -16,7 +16,7 @@ Information about Apple's privacy policy is available here: https://www.apple.co
 
 Your personal data can be deleted by deleting the Application from your Mac or deleting the Application's data using the iCloud Drive functionality (found in your operating systems' Settings).
 
-Additional data may be stored on Mac OS X in the folder: **~/Library/Containers/com.artproweb.swiftjsoneditor** and **~/Library/Group Containers/com.artproweb.swiftjsoneditor.group**
+Additional data may be stored on Mac OS X in the folder: **~/Library/Containers/com.artproweb.swiftjsoneditor** and **~/Library/Group Containers/M5485V448W.com.artproweb.swiftjsoneditor.group**
 
 # ANALYTICS DATA
 
