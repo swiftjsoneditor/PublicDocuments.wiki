@@ -47,7 +47,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## FlatButton
 
-(Flat Button)[https://github.com/OskarGroth/FlatButton]
+[Flat Button](https://github.com/OskarGroth/FlatButton)
 
 The MIT License (MIT)
 
@@ -61,7 +61,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## KingFisher
 
-(KingFisher)[https://github.com/onevcat/Kingfisher]
+[KingFisher](https://github.com/onevcat/Kingfisher)
 
 The MIT License (MIT)
 
