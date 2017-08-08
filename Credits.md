@@ -25,7 +25,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ## SimpleMDE
-(simplemde)[https://github.com/sparksuite/simplemde-markdown-editor]
+[simplemde](https://github.com/sparksuite/simplemde-markdown-editor)
 
 The MIT License (MIT)
 
